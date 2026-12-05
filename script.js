@@ -160,7 +160,7 @@
 
   function codeStep(email) {
     return '<h3 class="quote-modal-title">Check your email</h3>' +
-      '<p class="quote-modal-subtitle">We sent a 6-digit code to ' + esc(email) + '. It lasts 15 minutes.</p>' +
+      '<p class="quote-modal-subtitle">We sent a 6-digit code to ' + esc(email) + '. It lasts 10 minutes.</p>' +
       '<form class="calc-form" data-calc-code novalidate>' +
       '<label>Your code<input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" required></label>' +
       '<div class="quote-submit-row"><button type="submit" class="quote-submit">Show my estimate</button></div>' +
