@@ -697,6 +697,7 @@ section { position: relative; }
 }
 
 .footer-plate span { white-space: nowrap; }
+.footer-plate .footer-owner { white-space: normal; }
 
 .footer-links {
   display: flex;
